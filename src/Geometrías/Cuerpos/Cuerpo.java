@@ -1,9 +1,6 @@
 package Geometrías.Cuerpos;
 
-import Geometrías.Arista;
-import Geometrías.Geometria;
-import Geometrías.Punto;
-import Geometrías.Vector;
+import Geometrías.*;
 
 import java.awt.*;
 
@@ -26,7 +23,6 @@ public abstract class Cuerpo extends Geometria {
 
     @Override
     public void pintate(Graphics2D g2d) {
-
         for(int i = 0; i < this.puntos.length; i++){
             this.puntos[i].pintate(g2d);
         }
@@ -39,7 +35,6 @@ public abstract class Cuerpo extends Geometria {
 
     @Override
     public void muevete(Vector vector) {
-
         for(int i = 0; i < this.puntos.length; i++){
             this.puntos[i].muevete(vector);
         }
@@ -50,6 +45,13 @@ public abstract class Cuerpo extends Geometria {
     public void gira(double[] angulos, Punto centroGiro) {
         for(int i = 0; i < this.puntos.length; i++){
             this.puntos[i].gira(angulos, centroGiro);
+        }
+    }
+
+    @Override
+    public void proyectate(Camara camara){
+        for(int i = 0; i < puntos.length; i++){
+            this.puntos[i].proyectate(camara);
         }
     }
 

@@ -41,26 +41,30 @@ public class Lienzo extends JPanel{
     }
 
     public void mueveDerecha() {
-        escena.muevete(new Vector(-0.2,0,0));
-    }
-
-    public void mueveIzquierda() {
         escena.muevete(new Vector(0.2,0,0));
     }
 
-    public void mueveArriba() {
-        escena.muevete(new Vector(0,-0.2,0));
+    public void mueveIzquierda() {
+        escena.muevete(new Vector(-0.2,0,0));
     }
 
-    public void mueveAbajo() {
+    public void mueveArriba() {
         escena.muevete(new Vector(0,0.2,0));
     }
 
-    public void rotaIzquierda() {
-        escena.rota(new Vector(0,0.2,0));
+    public void mueveAbajo() {
+        escena.muevete(new Vector(0,-0.2,0));
     }
 
     public void rotaDerecha() {
+        escena.rota(new Vector(0,0.2,0));
+    }
+
+    public void rotaIzquierda() {
         escena.rota(new Vector(0,-0.2,0));
+    }
+
+    public void reinicia(){
+        escena.reinicia();
     }
 }

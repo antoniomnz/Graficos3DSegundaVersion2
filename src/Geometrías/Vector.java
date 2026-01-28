@@ -102,6 +102,15 @@ public class Vector {
         return "V = x:" + this.x + " y:" + this.y + " z:" + this.z;
     }
 
+    public static double productoPunto(Vector a, Vector b){
+        double acum = 0;
+        acum += (a.x * b.x);
+        acum += (a.y * b.y);
+        acum += (a.z * b.z);
+        return acum;
+
+    }
+
     public static void main(String[] args){
         Punto pDestino = new Punto(1, 1, 1);
         Punto pOrigen = new Punto(0, 0, 0);

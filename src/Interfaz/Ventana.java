@@ -22,13 +22,13 @@ public class Ventana extends JFrame {
         this.setLocationRelativeTo(null);
         this.setVisible(true);
 
-
         this.addKeyListener(new KeyAdapter() {
             @Override
             public void keyPressed(KeyEvent e) {
                 if(e.getKeyChar() == 'w'){
                     lienzo.mueveAdelante();
                 }
+
                 if(e.getKeyChar() == 's'){
                     lienzo.mueveAtras();
                 }
@@ -36,6 +36,7 @@ public class Ventana extends JFrame {
                 if(e.getKeyChar() == 'a'){
                     lienzo.mueveIzquierda();
                 }
+
                 if(e.getKeyChar() == 'd'){
                     lienzo.mueveDerecha();
                 }
@@ -43,6 +44,7 @@ public class Ventana extends JFrame {
                 if(e.getKeyChar() == ' '){
                     lienzo.mueveAbajo();
                 }
+
                 if(e.getKeyChar() == 'z'){
                     lienzo.mueveArriba();
                 }
@@ -50,8 +52,13 @@ public class Ventana extends JFrame {
                 if(e.getKeyChar() == 'q'){
                     lienzo.rotaIzquierda();
                 }
+
                 if(e.getKeyChar() == 'e'){
                     lienzo.rotaDerecha();
+                }
+
+                if(e.getKeyCode() == KeyEvent.VK_ESCAPE){
+                    lienzo.reinicia();
                 }
 
                 lienzo.paintComponent(getGraphics());
